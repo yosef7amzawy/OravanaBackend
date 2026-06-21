@@ -1,0 +1,15 @@
+C:\Users\TESTER\Desktop\OravanaBackend\Oravana.Api\Oravana.Application\bin\Debug\net10.0\Oravana.Application.deps.json
+C:\Users\TESTER\Desktop\OravanaBackend\Oravana.Api\Oravana.Application\bin\Debug\net10.0\Oravana.Application.dll
+C:\Users\TESTER\Desktop\OravanaBackend\Oravana.Api\Oravana.Application\bin\Debug\net10.0\Oravana.Application.pdb
+C:\Users\TESTER\Desktop\OravanaBackend\Oravana.Api\Oravana.Application\bin\Debug\net10.0\Oravana.Domain.dll
+C:\Users\TESTER\Desktop\OravanaBackend\Oravana.Api\Oravana.Application\bin\Debug\net10.0\Oravana.Domain.pdb
+C:\Users\TESTER\Desktop\OravanaBackend\Oravana.Api\Oravana.Application\obj\Debug\net10.0\Oravana.Application.csproj.AssemblyReference.cache
+C:\Users\TESTER\Desktop\OravanaBackend\Oravana.Api\Oravana.Application\obj\Debug\net10.0\Oravana.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TESTER\Desktop\OravanaBackend\Oravana.Api\Oravana.Application\obj\Debug\net10.0\Oravana.Application.AssemblyInfoInputs.cache
+C:\Users\TESTER\Desktop\OravanaBackend\Oravana.Api\Oravana.Application\obj\Debug\net10.0\Oravana.Application.AssemblyInfo.cs
+C:\Users\TESTER\Desktop\OravanaBackend\Oravana.Api\Oravana.Application\obj\Debug\net10.0\Oravana.Application.csproj.CoreCompileInputs.cache
+C:\Users\TESTER\Desktop\OravanaBackend\Oravana.Api\Oravana.Application\obj\Debug\net10.0\Oravana..AEB44DC4.Up2Date
+C:\Users\TESTER\Desktop\OravanaBackend\Oravana.Api\Oravana.Application\obj\Debug\net10.0\Oravana.Application.dll
+C:\Users\TESTER\Desktop\OravanaBackend\Oravana.Api\Oravana.Application\obj\Debug\net10.0\refint\Oravana.Application.dll
+C:\Users\TESTER\Desktop\OravanaBackend\Oravana.Api\Oravana.Application\obj\Debug\net10.0\Oravana.Application.pdb
+C:\Users\TESTER\Desktop\OravanaBackend\Oravana.Api\Oravana.Application\obj\Debug\net10.0\ref\Oravana.Application.dll

@@ -1,0 +1,501 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D08D1936-BCE1-DA8E-003A-5C067A13AA06}|Oravana.Api\\Oravana.Api.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D08D1936-BCE1-DA8E-003A-5C067A13AA06}|Oravana.Api\\Oravana.Api.csproj|solutionrelative:oravana.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D08D1936-BCE1-DA8E-003A-5C067A13AA06}|Oravana.Api\\Oravana.Api.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.api\\controllers\\portfoliocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D08D1936-BCE1-DA8E-003A-5C067A13AA06}|Oravana.Api\\Oravana.Api.csproj|solutionrelative:oravana.api\\controllers\\portfoliocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D08D1936-BCE1-DA8E-003A-5C067A13AA06}|Oravana.Api\\Oravana.Api.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.api\\controllers\\servicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D08D1936-BCE1-DA8E-003A-5C067A13AA06}|Oravana.Api\\Oravana.Api.csproj|solutionrelative:oravana.api\\controllers\\servicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D08D1936-BCE1-DA8E-003A-5C067A13AA06}|Oravana.Api\\Oravana.Api.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.api\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D08D1936-BCE1-DA8E-003A-5C067A13AA06}|Oravana.Api\\Oravana.Api.csproj|solutionrelative:oravana.api\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D08D1936-BCE1-DA8E-003A-5C067A13AA06}|Oravana.Api\\Oravana.Api.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D08D1936-BCE1-DA8E-003A-5C067A13AA06}|Oravana.Api\\Oravana.Api.csproj|solutionrelative:oravana.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|solutionrelative:oravana.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C5954F-0C3D-7A99-3DCB-B04216EED71D}|Oravana.Infrastructure\\Oravana.Infrastructure.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.infrastructure\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C5954F-0C3D-7A99-3DCB-B04216EED71D}|Oravana.Infrastructure\\Oravana.Infrastructure.csproj|solutionrelative:oravana.infrastructure\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C5954F-0C3D-7A99-3DCB-B04216EED71D}|Oravana.Infrastructure\\Oravana.Infrastructure.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.infrastructure\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C5954F-0C3D-7A99-3DCB-B04216EED71D}|Oravana.Infrastructure\\Oravana.Infrastructure.csproj|solutionrelative:oravana.infrastructure\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C5954F-0C3D-7A99-3DCB-B04216EED71D}|Oravana.Infrastructure\\Oravana.Infrastructure.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.infrastructure\\repositories\\portfoliorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C5954F-0C3D-7A99-3DCB-B04216EED71D}|Oravana.Infrastructure\\Oravana.Infrastructure.csproj|solutionrelative:oravana.infrastructure\\repositories\\portfoliorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C5954F-0C3D-7A99-3DCB-B04216EED71D}|Oravana.Infrastructure\\Oravana.Infrastructure.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.infrastructure\\repositories\\servicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C5954F-0C3D-7A99-3DCB-B04216EED71D}|Oravana.Infrastructure\\Oravana.Infrastructure.csproj|solutionrelative:oravana.infrastructure\\repositories\\servicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C5954F-0C3D-7A99-3DCB-B04216EED71D}|Oravana.Infrastructure\\Oravana.Infrastructure.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.infrastructure\\extensions\\infrastructureextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C5954F-0C3D-7A99-3DCB-B04216EED71D}|Oravana.Infrastructure\\Oravana.Infrastructure.csproj|solutionrelative:oravana.infrastructure\\extensions\\infrastructureextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C5954F-0C3D-7A99-3DCB-B04216EED71D}|Oravana.Infrastructure\\Oravana.Infrastructure.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.infrastructure\\repositories\\contactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C5954F-0C3D-7A99-3DCB-B04216EED71D}|Oravana.Infrastructure\\Oravana.Infrastructure.csproj|solutionrelative:oravana.infrastructure\\repositories\\contactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.application\\interfaces\\icontactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|solutionrelative:oravana.application\\interfaces\\icontactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.application\\interfaces\\iservicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|solutionrelative:oravana.application\\interfaces\\iservicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.application\\interfaces\\iportfoliorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|solutionrelative:oravana.application\\interfaces\\iportfoliorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D08D1936-BCE1-DA8E-003A-5C067A13AA06}|Oravana.Api\\Oravana.Api.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D08D1936-BCE1-DA8E-003A-5C067A13AA06}|Oravana.Api\\Oravana.Api.csproj|solutionrelative:oravana.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.application\\oravana.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|solutionrelative:oravana.application\\oravana.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.application\\dtos\\contact\\contactresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|solutionrelative:oravana.application\\dtos\\contact\\contactresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.application\\dtos\\services\\servicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|solutionrelative:oravana.application\\dtos\\services\\servicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.application\\dtos\\portfolio\\portfoliodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|solutionrelative:oravana.application\\dtos\\portfolio\\portfoliodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.application\\common\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|solutionrelative:oravana.application\\common\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82C5954F-0C3D-7A99-3DCB-B04216EED71D}|Oravana.Infrastructure\\Oravana.Infrastructure.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82C5954F-0C3D-7A99-3DCB-B04216EED71D}|Oravana.Infrastructure\\Oravana.Infrastructure.csproj|solutionrelative:oravana.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.application\\dtos\\contact\\contactrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|solutionrelative:oravana.application\\dtos\\contact\\contactrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.application\\dtos\\auth\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|solutionrelative:oravana.application\\dtos\\auth\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.application\\dtos\\auth\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|solutionrelative:oravana.application\\dtos\\auth\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.application\\dtos\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B68FA84-05EF-7093-1BEE-20226F132E17}|Oravana.Application\\Oravana.Application.csproj|solutionrelative:oravana.application\\dtos\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6675C073-716A-B762-E57D-F8FBB2FEEB4A}|Oravana.Domain\\Oravana.Domain.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.domain\\entities\\contactmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6675C073-716A-B762-E57D-F8FBB2FEEB4A}|Oravana.Domain\\Oravana.Domain.csproj|solutionrelative:oravana.domain\\entities\\contactmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6675C073-716A-B762-E57D-F8FBB2FEEB4A}|Oravana.Domain\\Oravana.Domain.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.domain\\entities\\portfolioitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6675C073-716A-B762-E57D-F8FBB2FEEB4A}|Oravana.Domain\\Oravana.Domain.csproj|solutionrelative:oravana.domain\\entities\\portfolioitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6675C073-716A-B762-E57D-F8FBB2FEEB4A}|Oravana.Domain\\Oravana.Domain.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.domain\\entities\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6675C073-716A-B762-E57D-F8FBB2FEEB4A}|Oravana.Domain\\Oravana.Domain.csproj|solutionrelative:oravana.domain\\entities\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6675C073-716A-B762-E57D-F8FBB2FEEB4A}|Oravana.Domain\\Oravana.Domain.csproj|c:\\users\\tester\\desktop\\oravanabackend\\oravana.api\\oravana.domain\\entities\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6675C073-716A-B762-E57D-F8FBB2FEEB4A}|Oravana.Domain\\Oravana.Domain.csproj|solutionrelative:oravana.domain\\entities\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PortfolioController.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Api\\Controllers\\PortfolioController.cs",
+              "RelativeDocumentMoniker": "Oravana.Api\\Controllers\\PortfolioController.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Api\\Controllers\\PortfolioController.cs",
+              "RelativeToolTip": "Oravana.Api\\Controllers\\PortfolioController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwAsAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T19:18:25.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ServicesController.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Api\\Controllers\\ServicesController.cs",
+              "RelativeDocumentMoniker": "Oravana.Api\\Controllers\\ServicesController.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Api\\Controllers\\ServicesController.cs",
+              "RelativeToolTip": "Oravana.Api\\Controllers\\ServicesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwAUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T19:17:54.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Api\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "Oravana.Api\\Controllers\\ContactController.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Api\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "Oravana.Api\\Controllers\\ContactController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T19:17:19.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Oravana.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Oravana.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowCYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T19:15:01.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Infrastructure\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Oravana.Infrastructure\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Infrastructure\\Services\\AuthService.cs",
+              "RelativeToolTip": "Oravana.Infrastructure\\Services\\AuthService.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAcwEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T17:54:05.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Oravana.Application\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "Oravana.Application\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T17:52:28.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Oravana.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Api\\Program.cs",
+              "RelativeToolTip": "Oravana.Api\\Program.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAADwvz4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T21:34:37.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Infrastructure\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "Oravana.Infrastructure\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Infrastructure\\Services\\TokenService.cs",
+              "RelativeToolTip": "Oravana.Infrastructure\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T17:53:23.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PortfolioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Infrastructure\\Repositories\\PortfolioRepository.cs",
+              "RelativeDocumentMoniker": "Oravana.Infrastructure\\Repositories\\PortfolioRepository.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Infrastructure\\Repositories\\PortfolioRepository.cs",
+              "RelativeToolTip": "Oravana.Infrastructure\\Repositories\\PortfolioRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:39:21.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ServiceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Infrastructure\\Repositories\\ServiceRepository.cs",
+              "RelativeDocumentMoniker": "Oravana.Infrastructure\\Repositories\\ServiceRepository.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Infrastructure\\Repositories\\ServiceRepository.cs",
+              "RelativeToolTip": "Oravana.Infrastructure\\Repositories\\ServiceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:38:53.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InfrastructureExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Infrastructure\\Extensions\\InfrastructureExtensions.cs",
+              "RelativeDocumentMoniker": "Oravana.Infrastructure\\Extensions\\InfrastructureExtensions.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Infrastructure\\Extensions\\InfrastructureExtensions.cs",
+              "RelativeToolTip": "Oravana.Infrastructure\\Extensions\\InfrastructureExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T12:56:23.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ContactRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Infrastructure\\Repositories\\ContactRepository.cs",
+              "RelativeDocumentMoniker": "Oravana.Infrastructure\\Repositories\\ContactRepository.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Infrastructure\\Repositories\\ContactRepository.cs",
+              "RelativeToolTip": "Oravana.Infrastructure\\Repositories\\ContactRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:38:25.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IPortfolioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\Interfaces\\IPortfolioRepository.cs",
+              "RelativeDocumentMoniker": "Oravana.Application\\Interfaces\\IPortfolioRepository.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\Interfaces\\IPortfolioRepository.cs",
+              "RelativeToolTip": "Oravana.Application\\Interfaces\\IPortfolioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:37:27.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IServiceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\Interfaces\\IServiceRepository.cs",
+              "RelativeDocumentMoniker": "Oravana.Application\\Interfaces\\IServiceRepository.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\Interfaces\\IServiceRepository.cs",
+              "RelativeToolTip": "Oravana.Application\\Interfaces\\IServiceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:37:05.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IContactRepository.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\Interfaces\\IContactRepository.cs",
+              "RelativeDocumentMoniker": "Oravana.Application\\Interfaces\\IContactRepository.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\Interfaces\\IContactRepository.cs",
+              "RelativeToolTip": "Oravana.Application\\Interfaces\\IContactRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:36:36.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Oravana.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\Oravana.Application.csproj",
+              "RelativeDocumentMoniker": "Oravana.Application\\Oravana.Application.csproj",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\Oravana.Application.csproj",
+              "RelativeToolTip": "Oravana.Application\\Oravana.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-28T09:55:30.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Oravana.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Api\\appsettings.json",
+              "RelativeToolTip": "Oravana.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-27T12:55:07.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Oravana.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Oravana.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwAMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T12:54:20.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\Common\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "Oravana.Application\\Common\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\Common\\ApiResponse.cs",
+              "RelativeToolTip": "Oravana.Application\\Common\\ApiResponse.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T12:45:56.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PortfolioDto.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\DTOs\\Portfolio\\PortfolioDto.cs",
+              "RelativeDocumentMoniker": "Oravana.Application\\DTOs\\Portfolio\\PortfolioDto.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\DTOs\\Portfolio\\PortfolioDto.cs",
+              "RelativeToolTip": "Oravana.Application\\DTOs\\Portfolio\\PortfolioDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T12:45:28.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ServiceDto.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\DTOs\\Services\\ServiceDto.cs",
+              "RelativeDocumentMoniker": "Oravana.Application\\DTOs\\Services\\ServiceDto.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\DTOs\\Services\\ServiceDto.cs",
+              "RelativeToolTip": "Oravana.Application\\DTOs\\Services\\ServiceDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T12:45:03.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ContactResponse.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\DTOs\\Contact\\ContactResponse.cs",
+              "RelativeDocumentMoniker": "Oravana.Application\\DTOs\\Contact\\ContactResponse.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\DTOs\\Contact\\ContactResponse.cs",
+              "RelativeToolTip": "Oravana.Application\\DTOs\\Contact\\ContactResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T12:44:33.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ContactRequest.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\DTOs\\Contact\\ContactRequest.cs",
+              "RelativeDocumentMoniker": "Oravana.Application\\DTOs\\Contact\\ContactRequest.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\DTOs\\Contact\\ContactRequest.cs",
+              "RelativeToolTip": "Oravana.Application\\DTOs\\Contact\\ContactRequest.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA1wA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T12:44:06.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AuthResponse.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\DTOs\\Auth\\AuthResponse.cs",
+              "RelativeDocumentMoniker": "Oravana.Application\\DTOs\\Auth\\AuthResponse.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\DTOs\\Auth\\AuthResponse.cs",
+              "RelativeToolTip": "Oravana.Application\\DTOs\\Auth\\AuthResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T12:43:21.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\DTOs\\Auth\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "Oravana.Application\\DTOs\\Auth\\RegisterRequest.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\DTOs\\Auth\\RegisterRequest.cs",
+              "RelativeToolTip": "Oravana.Application\\DTOs\\Auth\\RegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T12:42:50.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\DTOs\\Auth\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "Oravana.Application\\DTOs\\Auth\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Application\\DTOs\\Auth\\LoginRequest.cs",
+              "RelativeToolTip": "Oravana.Application\\DTOs\\Auth\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T12:42:16.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ContactMessage.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Domain\\Entities\\ContactMessage.cs",
+              "RelativeDocumentMoniker": "Oravana.Domain\\Entities\\ContactMessage.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Domain\\Entities\\ContactMessage.cs",
+              "RelativeToolTip": "Oravana.Domain\\Entities\\ContactMessage.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA1wAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T12:35:52.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PortfolioItem.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Domain\\Entities\\PortfolioItem.cs",
+              "RelativeDocumentMoniker": "Oravana.Domain\\Entities\\PortfolioItem.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Domain\\Entities\\PortfolioItem.cs",
+              "RelativeToolTip": "Oravana.Domain\\Entities\\PortfolioItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwAYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T12:35:24.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Service.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Domain\\Entities\\Service.cs",
+              "RelativeDocumentMoniker": "Oravana.Domain\\Entities\\Service.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Domain\\Entities\\Service.cs",
+              "RelativeToolTip": "Oravana.Domain\\Entities\\Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T12:34:55.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Domain\\Entities\\AppUser.cs",
+              "RelativeDocumentMoniker": "Oravana.Domain\\Entities\\AppUser.cs",
+              "ToolTip": "C:\\Users\\TESTER\\Desktop\\OravanaBackend\\Oravana.Api\\Oravana.Domain\\Entities\\AppUser.cs",
+              "RelativeToolTip": "Oravana.Domain\\Entities\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T12:33:25.732Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

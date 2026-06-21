@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Oravana.Api/Oravana.Api.csproj" />
+  <Project Path="Oravana.Application/Oravana.Application.csproj" />
+  <Project Path="Oravana.Domain/Oravana.Domain.csproj" />
+  <Project Path="Oravana.Infrastructure/Oravana.Infrastructure.csproj" />
+</Solution>
